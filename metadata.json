@@ -1,0 +1,7 @@
+{
+  "name": "Vira Sure Pvt Ltd - Solar Solutions",
+  "description": "A comprehensive solar rooftop solutions platform for Vira Sure Pvt Ltd featuring advanced ROI calculators, PM Surya Ghar subsidy guidance, and an AI-powered solar expert assistant.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
